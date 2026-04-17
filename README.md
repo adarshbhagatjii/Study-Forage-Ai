@@ -19,7 +19,7 @@
 </div>
 ## 📌 Live Demo
 
-🔗 **Live Demo:** [study-forage-ai](https://study-forage-ai.streamlit.app/))
+🔗 **Live Demo:** [study-forage-ai](https://study-forage-ai.streamlit.app/)
 
 ---
 
